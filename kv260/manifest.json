@@ -1,0 +1,10 @@
+{
+  "core_id": "odyssey2",
+  "name": "Magnavox Odyssey 2 / Videopac",
+  "category": "Console",
+  "repo": "KriSTer-devel/Odyssey2_KriSTer",
+  "upstream_repo": "https://github.com/MiSTer-devel/Odyssey2_MiSTer",
+  "upstream_commit": "3ea6a6119e7d",
+  "status": "PORTED + XSIM ELAB + VERILATOR SV-LINT PASS (pending morning Vivado .bit.bin & KV260 HDMI test)",
+  "notes": "Fixed 42.95MHz MMCM PLL (-0.013%) & ADC_BUS inout."
+}
